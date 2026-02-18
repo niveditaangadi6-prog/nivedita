@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nivedita Angadi | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  font-size:18px;
+  line-height:1.7;
+}
+
+/* ===== HEADER ===== */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 80px;
+  background:#020617;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:bold;
+  color:cyan;
+}
+
+nav a{
+  margin-left:30px;
+  text-decoration:none;
+  font-size:18px;
+  color:white;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:cyan;
+}
+
+/* ===== HOME ===== */
+.home{
+  min-height:100vh;
+  padding:120px 100px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.home-text h3{
+  font-size:26px;
+}
+
+.home-text h1{
+  font-size:58px;
+  margin:10px 0;
+}
+
+.home-text h2{
+  font-size:32px;
+}
+
+.home-text span{
+  color:cyan;
+}
+
+.home-text p{
+  font-size:20px;
+  max-width:550px;
+  margin-top:15px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 30px;
+  background:cyan;
+  color:black;
+  border-radius:30px;
+  text-decoration:none;
+  font-size:18px;
+  transition:0.4s;
+}
+
+.btn:hover{
+  box-shadow:0 0 30px cyan;
+}
+
+.home-img img{
+  width:300px;
+  border-radius:50%;
+  box-shadow:0 0 40px cyan;
+  transition:0.5s;
+}
+
+.home-img img:hover{
+  transform:scale(1.08);
+}
+
+/* ===== SECTIONS ===== */
+section{
+  padding:100px;
+  text-align:center;
+}
+
+.section-title{
+  font-size:42px;
+  color:cyan;
+  margin-bottom:30px;
+}
+
+/* ===== ABOUT ===== */
+#about p{
+  font-size:20px;
+  max-width:900px;
+  margin:auto;
+}
+
+/* ===== EDUCATION ===== */
+.education-box{
+  max-width:800px;
+  margin:30px auto;
+  background:#020617;
+  padding:30px;
+  border-radius:20px;
+  border:1px solid rgba(0,255,255,0.2);
+  transition:0.4s;
+}
+
+.education-box:hover{
+  box-shadow:0 0 25px cyan;
+  transform:translateY(-8px);
+}
+
+.education-box h3{
+  font-size:26px;
+  color:cyan;
+}
+
+.education-box p{
+  font-size:19px;
+  margin-top:10px;
+}
+
+/* ===== SKILLS ===== */
+.skills-box span{
+  display:inline-block;
+  margin:12px;
+  padding:12px 25px;
+  font-size:18px;
+  border:1px solid cyan;
+  border-radius:25px;
+  transition:0.3s;
+}
+
+.skills-box span:hover{
+  background:cyan;
+  color:black;
+}
+
+/* ===== PROJECTS ===== */
+.projects-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(320px,1fr));
+  gap:30px;
+  margin-top:40px;
+}
+
+.project-card{
+  background:#020617;
+  padding:30px;
+  border-radius:20px;
+  text-align:left;
+  border:1px solid rgba(0,255,255,0.2);
+  transition:0.4s;
+}
+
+.project-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px cyan;
+}
+
+.project-card h3{
+  font-size:26px;
+  color:cyan;
+  margin-bottom:15px;
+}
+
+.project-card p{
+  font-size:19px;
+}
+
+.project-card span{
+  display:block;
+  margin-top:15px;
+  font-size:16px;
+  color:#94a3b8;
+}
+/*==contact==*/
+.contact-box{
+  max-width:600px;
+  margin: auto;
+  background:#020617;
+  padding:40px;
+  border-radius:20px;
+  border:1px solid rgba(0,255,255,0.2);
+  transition:0.4s;
+}
+.contact-box:hover{
+  box-shadow:0 0 25px cyan;
+}
+.contact-box p{
+  font-size:20=px;
+  margin:15px 0;
+}
+.contact-box a{
+  color:cyan
+  text-decoration:none;
+}
+.contact-box a:hover{
+  text-decoration:underline;
+}
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  header{padding:20px 40px;}
+  .home{flex-direction:column;text-align:center;}
+  .home-img{margin-top:40px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Portfolio.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+  <div class="home-text">
+    <h3>Hello, It's Me</h3>
+    <h1>Nivedita Angadi</h1>
+    <h2><span>Computer Science Student</span></h2>
+    <p>
+      Final-year Computer Science student passionate about frontend development
+      and machine learning. I enjoy building clean, responsive, and modern web applications.
+    </p>
+    <a href="#" class="btn">Download CV</a>
+  </div>
+
+  <div class="home-img">
+    <img src="myphoto.jpg.jpeg" alt="Profile">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a Computer Science student with strong interest in web development and
+    machine learning. I have worked on academic and real-world projects and enjoy
+    learning new technologies to improve my skills.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="education-box">
+  <h3>Diploma in Computer Science</h3>
+  <p>
+    Government Polytechnic Mundgod<br>
+    2020-2023<br>
+  </p>
+</div>
+  <div class="education-box">
+    <h3>Bachelor of Engineering – Computer Science</h3>
+    <p>
+      Government Engineering College Nargund<br>
+      2023 – 2026<br>
+      
+    </p>
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-box">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+    <span>Machine Learning</span>
+    
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-container">
+<div class="project-card">
+  <h3>Antivirus Software</h3>
+  <p>
+    Developed an antivirus software using Python that detects and removes malware
+    from the system. Implemented signature-based and heuristic detection methods
+    with a user-friendly interface.
+  </p>
+</div>
+    <div class="project-card">
+      <h3>Parkinson’s Disease Detection</h3>
+      <p>
+        Developed a machine learning system using Kaggle dataset to detect Parkinson’s
+        disease. Implemented SVM, Random Forest, and Logistic Regression with data
+        preprocessing and performance evaluation.
+      </p>
+      <span>Python • Machine Learning • Kaggle</span>
+    </div>
+
+    <div class="project-card">
+      <h3>Astro Defend:ML based warning system for hazardous asteroid</h3>
+      <p>
+        Developed a machine learning-based warning system to predict hazardous asteroids
+        using NASA's Near Earth Object dataset. Implemented data preprocessing, feature
+        engineering, and classification algorithms to identify potential threats.
+      </p>
+      <span>Python • ML • Data Analysis</span>
+    </div>
+
+  </div>
+</section>
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="contact-box">
+    <p> <a href="mailto:niveditaangadi6@gmail.com"></a></p>
+    <p> <a href="tel:9538642711"></a></p>
+    <p>
+      LinkedIn: <a href="https://www.linkedin.com/in/nivedita-angadi-6b1b3224a/">linkedin.com/in/nivedita-angadi</a>
+    </p>
+    <p>
+      GitHub: <a href="">github.com/NiveditaAngadi</a>"
+    </p>
+    </div>
+    </section>
+    </body>
+</html>
